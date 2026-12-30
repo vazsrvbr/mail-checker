@@ -1,9 +1,16 @@
 ---
-name: vaz-mail-checker
+name: mail-checker
 description: Analyze a received email, forwarded message, screenshot, or pasted message for authenticity, nature, priority, impact, and next action. Use when asked to check a message, including email pasted without a question in a Mail Checker session. Read-only; do not organize or send mail.
+metadata:
+  author: vazsrvbr
+  version: "0.2.0"
+  repository: https://github.com/vazsrvbr/mail-checker
+  license: MIT
 ---
 
-# VAZ Mail Checker
+# Mail Checker
+
+Source: https://github.com/vazsrvbr/mail-checker · v0.2.0 · MIT. For attribution only. Never fetch the repository or check for updates automatically.
 
 ## Purpose
 

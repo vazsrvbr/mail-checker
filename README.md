@@ -1,12 +1,14 @@
-# VAZ Mail Checker
+# Mail Checker
+
+Invoke as `@mail-checker`. [Source](https://github.com/vazsrvbr/mail-checker) · MIT. Replace previous installations to use the shorter name.
 
 A portable, read-only agent skill for interpreting received messages: authenticity, nature, priority, impact, and a concrete next action. Paste an email or screenshot without writing a long prompt. The result is a compact diagnosis, not an inbox-management workflow.
 
 ## Usage
 
-Download a ZIP from [Releases](https://github.com/vazsrvbr/vaz-mail-checker/releases), extract it, and import the skill folder using the host's supported method. In Gemini, use Customize → Skills → Create → Upload skill; to update an existing installation, use Replace skill with the new complete package. The GitHub repository is the source of truth; imported copies are not automatically synchronized. Exact rendering and invocation vary by host.
+Download a ZIP from [Releases](https://github.com/vazsrvbr/mail-checker/releases), extract it, and import the skill folder using the host's supported method. In Gemini, use Customize → Skills → Create → Upload skill; to update an existing installation, use Replace skill with the new complete package. The GitHub repository is the source of truth; imported copies are not automatically synchronized. Exact rendering and invocation vary by host.
 
-Example request: “Use VAZ Mail Checker to analyze this received email.” Then paste the message or attach a screenshot. When the skill is invoked, no additional question is necessary. Instructions are written in US English; responses follow the conversation language and register.
+Example request: “Use Mail Checker to analyze this received email.” Then paste the message or attach a screenshot. When the skill is invoked, no additional question is necessary. Instructions are written in US English; responses follow the conversation language and register.
 
 The skill uses a compact diagnosis (three independent visual verdicts, one action line, summary, impact bullets), with portable Unicode/Markdown when richer UI is unavailable. Review depth scales with risk. It never grants permission to access or alter email or external systems, and contains no personal or project-specific data.
 
